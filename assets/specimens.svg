@@ -13,7 +13,7 @@
     <circle cx="10" cy="-2.5" r="2.4" fill="#fff"/><circle cx="10.7" cy="-2.5" r="1.2" fill="#0b1c2c"/>
   </g></g>
     <text x="26" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#fff">Calculadora-React</text>
-    <text x="26" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9d3e1">A project in progress.</text>
+    <text x="26" y="90" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9d3e1">Calculadora feita em React e Typescript para treino e e…</text>
     <text x="26" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cfe3ee">★ 0   forks 0</text>
     <circle cx="132" cy="106" r="5" fill="#3178c6"/><text x="144" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cfe3ee">TypeScript</text>
 <rect x="458" y="2" width="440" height="130" rx="16" fill="url(#card)" stroke="#1d4d68"/>
@@ -52,7 +52,7 @@
     <circle cx="10" cy="-2.5" r="2.4" fill="#fff"/><circle cx="10.7" cy="-2.5" r="1.2" fill="#0b1c2c"/>
   </g></g>
     <text x="482" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#fff">ph-fre1tas</text>
-    <text x="482" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9d3e1">A project in progress.</text>
+    <text x="482" y="236" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9d3e1">Meu README.</text>
     <text x="482" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cfe3ee">★ 0   forks 0</text>
     <circle cx="588" cy="252" r="5" fill="#f1e05a"/><text x="600" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cfe3ee">JavaScript</text>
 <rect x="2" y="294" width="440" height="130" rx="16" fill="url(#card)" stroke="#1d4d68"/>
